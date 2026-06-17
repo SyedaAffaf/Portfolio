@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syeda Affaf Jeelani | Aesthetic Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:'Poppins',sans-serif;
+color:white;
+background:linear-gradient(-45deg,#ffb6d9,#d8b4fe,#f9a8d4,#c4b5fd);
+background-size:400% 400%;
+animation:bgShift 15s ease infinite;
+overflow-x:hidden;
+}
+@keyframes bgShift{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.floating{
+position:fixed;
+font-size:20px;
+opacity:.25;
+animation:float 12s linear infinite;
+pointer-events:none;
+}
+@keyframes float{
+from{transform:translateY(100vh)}
+to{transform:translateY(-120px)}
+}
+
+header{
+position:sticky;top:0;
+backdrop-filter:blur(15px);
+background:rgba(255,255,255,.15);
+padding:18px 40px;
+display:flex;justify-content:space-between;
+z-index:1000;
+}
+header a{color:white;text-decoration:none;margin-left:20px}
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+animation:fadeUp 1s ease;
+}
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:4.5rem;
+text-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+.hero p{
+max-width:700px;
+margin:20px 0;
+font-size:1.1rem;
+}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+border-radius:40px;
+text-decoration:none;
+color:white;
+background:rgba(255,255,255,.2);
+backdrop-filter:blur(10px);
+margin:8px;
+transition:.3s;
+}
+.btn:hover{
+transform:translateY(-4px) scale(1.05);
+}
+
+section{padding:90px 20px}
+.container{max-width:1150px;margin:auto}
+
+.title{
+font-family:'Playfair Display',serif;
+font-size:2.7rem;
+margin-bottom:20px;
+}
+
+.glass{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.25);
+border-radius:28px;
+padding:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(18px);
+border-radius:28px;
+padding:25px;
+transition:.4s;
+}
+.card:hover{
+transform:translateY(-10px) rotate(.5deg);
+box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.emoji{
+font-size:4rem;
+margin-bottom:15px;
+}
+
+.tags span{
+display:inline-block;
+background:rgba(255,255,255,.2);
+padding:7px 12px;
+border-radius:20px;
+margin:4px;
+font-size:.85rem;
+}
+
+.card a{
+color:white;
+font-weight:600;
+display:block;
+margin-top:10px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(255,255,255,.1);
+backdrop-filter:blur(12px);
+}
+
+@media(max-width:768px){
+.hero h1{font-size:3rem}
+}
+</style>
+</head>
+<body>
+
+<div class="floating" style="left:10%">♡</div>
+<div class="floating" style="left:30%;animation-delay:3s">✦</div>
+<div class="floating" style="left:55%;animation-delay:6s">♡</div>
+<div class="floating" style="left:75%;animation-delay:1s">✦</div>
+<div class="floating" style="left:90%;animation-delay:5s">♡</div>
+
+<header>
+<div>♡ SAJ</div>
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Syeda Affaf Jeelani</h1>
+<p>UI/UX Designer & Front-End Developer crafting beautiful digital experiences with creativity, elegance, and modern design.</p>
+<div>
+<a href="#projects" class="btn">View Projects</a>
+<a href="#contact" class="btn">Let's Connect</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<div class="glass">
+<h2 class="title">About Me ✨</h2>
+<p>Computer Science undergraduate passionate about UI/UX Design, Front-End Development, Figma, React, and creating aesthetic user-centered digital experiences.</p>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 class="title">Featured Projects 🌸</h2>
+
+<div class="projects">
+
+<div class="card">
+<div class="emoji">🍰</div>
+<h3>Fifi's Oven</h3>
+<p>Premium artisan bakery storefront built using React, Vite and CSS with shopping basket functionality, responsive layouts and elegant branding.</p>
+<div class="tags">
+<span>React</span><span>Vite</span><span>CSS</span>
+</div>
+<a href="https://lnkd.in/dBqPPJix">🔗 Live Demo</a>
+<a href="https://lnkd.in/dFxwzfbH">📂 GitHub</a>
+</div>
+
+<div class="card">
+<div class="emoji">🏥</div>
+<h3>Smart Queue App</h3>
+<p>Queue management solution featuring token generation, live queue simulation, multi-screen navigation and glassmorphism UI.</p>
+<div class="tags">
+<span>HTML</span><span>CSS</span><span>JavaScript</span>
+</div>
+<a href="https://lnkd.in/ghXqu_xC">🔗 Live Demo</a>
+<a href="https://lnkd.in/ghRe9vy3">📂 GitHub</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="glass">
+<h2 class="title">Contact 💌</h2>
+<p>Email: syedaaffafajeelani@gmail.com</p>
+<p>Karachi, Pakistan</p>
+<p>LinkedIn: linkedin.com/in/syeda-affaf-jeelani-4b4b75335</p>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Syeda Affaf Jeelani • Designed with ♡
+</footer>
+
+</body>
+</html>
